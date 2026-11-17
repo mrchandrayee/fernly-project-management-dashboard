@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7f6"><title>Fernly — Project Management</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-accent="ocean">
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">F</span><b>Fernly</b></div>
+    <div class="side-label">MENU</div>
+    <nav id="nav">
+      <button class="nav-link active" data-page="dashboard"><span>▦</span>Dashboard</button>
+      <button class="nav-link" data-page="tasks"><span>☷</span>Tasks <i class="count">13</i></button>
+      <button class="nav-link" data-page="calendar"><span>▦</span>Calendar</button>
+      <button class="nav-link" data-page="analytics"><span>◔</span>Analytics</button>
+      <button class="nav-link" data-page="team"><span>♧</span>Team</button>
+    </nav>
+    <div class="side-label general">GENERAL</div>
+    <nav>
+      <button class="nav-link" data-page="settings"><span>⚙</span>Settings</button>
+      <button class="nav-link" data-page="help"><span>ⓘ</span>Help</button>
+      <button class="nav-link" id="logout"><span>↪</span>Logout</button>
+    </nav>
+    <div class="mobile-promo"><b>◉</b><strong>Fernly for iOS &amp; Android</strong><small>Your board, in your pocket.</small><button>Download</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <label class="search"><span>⌕</span><input id="search" placeholder="Search projects &amp; people"><kbd>⌘ K</kbd></label>
+      <div class="user-area"><button class="top-icon" aria-label="Messages">✉</button><button class="top-icon" aria-label="Notifications">♧<i></i></button><div class="user-chip"><span class="avatar peach">NC</span><span><b>Noah Castell</b><small>noah@fernly.app</small></span></div></div>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+<div class="overlay hidden" id="overlay"><section class="modal" role="dialog" aria-modal="true"><button class="modal-x" id="modal-x">×</button><h2 id="modal-title">New project</h2><p id="modal-sub">Add a project to your workspace.</p><form id="modal-form"><label>Project name<input id="project-name" required placeholder="e.g. Website redesign"></label><label>Due date<input id="project-date" type="date" required></label><button class="primary full" type="submit">Add project</button></form></section></div>
+<aside class="drawer hidden" id="drawer"><button class="drawer-x" id="drawer-x">×</button><div id="drawer-content"></div></aside>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
